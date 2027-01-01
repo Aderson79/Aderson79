@@ -1,10 +1,11 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="900" alt="Aderson J. Mesquita, software engineer at Grupo Ora and Vero Solutions. End to end: database, backend, frontend, cloud and AI." />
+<img src="./assets/banner.svg" width="900" alt="Aderson Mesquita, co-founder of Elos." />
 
-<a href="https://www.linkedin.com/in/aderson-mesquita-2bb208353/"><img src="https://img.shields.io/badge/LinkedIn-060A1A?style=for-the-badge&logo=linkedin&logoColor=00E5FF" alt="LinkedIn" /></a>
-<a href="mailto:meskytaaderson@hotmail.com"><img src="https://img.shields.io/badge/Email-060A1A?style=for-the-badge&logo=gmail&logoColor=00E5FF" alt="Email" /></a>
-<a href="https://github.com/Aderson79"><img src="https://img.shields.io/badge/GitHub-060A1A?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub" /></a>
+<a href="https://elos-ai.tech"><img src="./assets/btn-elos.svg" height="44" alt="Elos website: elos-ai.tech" /></a>
+<a href="https://www.linkedin.com/in/aderson-mesquita-2bb208353/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
+<a href="mailto:meskytaaderson@hotmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email" /></a>
+<a href="https://github.com/Aderson79"><img src="./assets/btn-github.svg" height="44" alt="GitHub" /></a>
 
 </div>
 
@@ -12,35 +13,43 @@
 
 <img align="right" width="30%" alt="Animated line-art portrait of Aderson" src="./assets/portrait.gif" />
 
-I build products end to end: backend, frontend, database, cloud infrastructure on AWS, and the generative AI that ties them together. Today I do that at **Grupo Ora** and **Vero Solutions**, shipping software that real clients use every day.
+I co-founded **[Elos](https://elos-ai.tech)**, a company in Teresina, Brazil, that builds custom software and AI agents. I help run the company and I still build: backend, frontend, database, cloud on AWS and applied AI.
 
-What I enjoy most is applied AI and systems designed to scale, the kind of work where a model is only useful once the architecture around it holds up.
+Off-the-shelf tools are made for the average company. Whatever makes a business different ends up in a side spreadsheet. At Elos we start by listening to the people who run the process, and only then write code, so the system fits the business.
 
 I'm also a **Software Engineering** undergraduate. Before that, I ranked **1st overall** in the entrance exam for Computer Engineering at the **Federal University of Sergipe (UFS)**.
 
-- 📍 Brazil
-- 🗣️ Professional English: I work with international teams, technical content and documentation in English
+- 📍 Teresina, Brazil
+- 🌎 Built Career Angel, an AI career-guidance platform for the US market
+- 🗣️ Professional English
 - ☁️ 3 AWS Academy certifications, including Machine Learning for NLP
-- 🤝 Open to networking and new challenges
+- 🤝 Open to talking about projects and partnerships
 
 <br clear="both" />
 
-<img src="./assets/h-building.svg" width="900" alt="What I've been building" />
+<img src="./assets/h-building.svg" width="900" alt="What we're building at Elos" />
 
-Most of my work lives in private repositories. At **Grupo Ora** I build the systems that run the group's companies across energy, telecom and industry: ERP, CRMs, customer service, field operations, a console for our internal AI agent, and the security hardening of the databases behind them. Outside of that, I ship client products at **Vero Solutions**, websites, and a donation platform for a nonprofit.
+Most of this work lives in private repositories.
 
 <p align="center">
-  <img src="./assets/card-erp.svg" width="410" alt="ERP Ora Energy, Grupo Ora. ERP for an EV charging network: staged projects with approval gates, work orders, maintenance, CSMS integration and a map that recommends new charging sites. Stack: React, TypeScript, Fastify, PostgreSQL, MapLibre, Docker." />
-  <img src="./assets/card-career-angel.svg" width="410" alt="Career Angel, Vero Solutions. AI career-recommendation platform. I work on the backend: the AI pipeline and the matching engine built on O*NET occupational data. Stack: Next.js, TypeScript, Supabase (pgvector), OpenAI, xAI Grok, Upstash Redis, Sentry." />
+  <img src="./assets/card-ora-energy.svg" width="410" alt="Ora Energy: EV charging network. A management system for the whole network (new sites, construction, work orders, maintenance) and the app drivers use to find a station, charge and pay. Stack: React, TypeScript, Fastify, PostgreSQL, MapLibre, Docker." />
+  <img src="./assets/card-piaui-industria.svg" width="410" alt="Piauí Indústria: sales and construction jobs. CRM with quotes, proposals and job tracking, plus a mobile app for the site crew to check each item with photos. Stack: React, Vite, Node.js, PostgreSQL, Docker." />
+  <img src="./assets/card-pets-school.svg" width="410" alt="The Pets School: pet daycare and boarding. The website, plus the staff app: check-in and check-out with QR tags, kennels, vaccine reminders to owners and monthly plans. Stack: Svelte, Vite, Fastify, PostgreSQL, Docker." />
 </p>
 
-- **CRM Piauí Indústrias** · Grupo Ora<br />
-  CRM and field operations for construction jobs: sales funnel, quotes, proposals, site visits and trips, role-based access and a mobile field app.<br />
-  <sub>React · Vite · Node.js · PostgreSQL · Docker</sub>
+<img src="./assets/h-international.svg" width="900" alt="International work" />
 
-- **Facial Recognition API** · Piauí State Department of Justice<br />
-  Facial recognition service integrated with the state penitentiary management system.<br />
-  <sub>Python · FastAPI · MongoDB</sub>
+<p align="center">
+  <img src="./assets/card-career-angel.svg" width="900" alt="Career Angel, international project for the USA: AI career guidance for people in the United States. Stack: Next.js, TypeScript, Supabase, OpenAI." />
+</p>
+
+**Career Angel** · Vero Solutions · until November 2026
+
+While we were still in college in Piauí, a classmate and I built Career Angel with Thomas Stith III, an American politician, and other American partners: a career-guidance platform for people in the United States that uses AI to personalize each recommendation and improve the results. The two of us were the only developers, and we took it from an idea to a real product. I worked on the backend: the AI pipeline and the matching engine built on O\*NET occupational data.
+
+That work became my undergraduate thesis, *Profile synthesis and LLM re-ranking for recommending occupations from RIASEC interests*, evaluated with synthetic profiles on the O\*NET catalog. It received a grade of **9.6 out of 10**. Code and experiment: [tcc-motor](https://github.com/Aderson79/tcc-motor).
+
+**Other work**
 
 - **FacialPoint** · Personal project<br />
   Attendance control system based on facial recognition.<br />
@@ -87,8 +96,8 @@ Most of my work lives in private repositories. At **Grupo Ora** I build the syst
 
 <div align="center">
 
-About technology, collaborations and new challenges.
+Does your company still run on spreadsheets, WhatsApp and systems that don't talk to each other? Tell me how it works today.
 
-[LinkedIn](https://www.linkedin.com/in/aderson-mesquita-2bb208353/) · [GitHub](https://github.com/Aderson79) · [meskytaaderson@hotmail.com](mailto:meskytaaderson@hotmail.com)
+[Elos: elos-ai.tech](https://elos-ai.tech) · [LinkedIn](https://www.linkedin.com/in/aderson-mesquita-2bb208353/) · [meskytaaderson@hotmail.com](mailto:meskytaaderson@hotmail.com)
 
 </div>
